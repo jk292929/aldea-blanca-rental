@@ -255,5 +255,11 @@ node scripts/generate-brand-assets.js
 
 ## Deployment
 
-Hosted on Cloudflare Pages, deployed automatically on every push to `main`.
-Domain: aldeablancarental.com.
+Hosted on Cloudflare (Workers static assets), deployed automatically on every
+push to `main`. Domain: aldeablancarental.com.
+
+`wrangler.jsonc` publishes the whole directory, so **`.assetsignore` decides what
+stays private** — the repo itself (`.git/`), this README, the config, `scripts/`,
+`partials/`, the template and the original photos. Until 2026-11-23 there was no
+such file and all of it, git history included, was served publicly. A new file
+or folder that is not part of the page needs a line there.

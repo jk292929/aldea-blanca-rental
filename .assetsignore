@@ -1,0 +1,13 @@
+# Allt i repot som INTE är sajten. `wrangler.jsonc` publicerar hela katalogen
+# ("directory": "./"), så utan den här filen serverades .git/ (hela historiken),
+# README, wrangler-configen, skripten och originalfotona publikt (mätt 2026-11-23).
+# Ny katalog eller fil som inte hör till sidan → en rad här.
+.git
+.gitignore
+.DS_Store
+README.md
+wrangler.jsonc
+index.template.html
+partials
+scripts
+photos-original
