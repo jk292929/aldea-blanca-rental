@@ -35,7 +35,7 @@ function withTrend(now, before) {
   return `${now} (${diff > 0 ? '+' : ''}${diff})`;
 }
 
-runScript({ name: 'aldeablanca-weekly', timeoutMs: 10 * 60_000, run: async () => {
+runScript({ name: 'aldeablanca-weekly', timeoutMs: 10 * 60_000, journal: 'com.joachim.aldeablanca-weekly', run: async () => {
   if (!process.env.CLOUDFLARE_ANALYTICS_TOKEN) {
     console.error(`${PREFIX} CLOUDFLARE_ANALYTICS_TOKEN saknas i miljon`);
     await notify({

@@ -60,7 +60,7 @@ function siteRange(html) {
   return m ? { low: Number(m[1]), high: Number(m[2]) } : null;
 }
 
-runScript({ name: 'aldeablanca-quarterly', timeoutMs: 10 * 60_000, run: async () => {
+runScript({ name: 'aldeablanca-quarterly', timeoutMs: 10 * 60_000, journal: 'com.joachim.aldeablanca-quarterly', run: async () => {
   let site, listing;
   try {
     [site, listing] = await Promise.all([fetchText(SITE), fetchText(LISTING)]);
